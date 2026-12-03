@@ -1,8 +1,10 @@
-streamlit
-pandas
-numpy
-scikit-learn
-xgboost
-joblib
-plotly
-Sastrawi
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+# model .joblib dilatih dengan scikit-learn 1.6.1; versi lain memunculkan peringatan/berisiko
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib==1.6.0
+plotly==7.2.0
+altair==6.3.0
+Sastrawi==1.0.1
